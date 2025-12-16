@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register | MindEase</title>
+
+<!-- Bootstrap & Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Style -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+
+<!-- Bubble background -->
+<div class="bubble depression"></div>
+<div class="bubble anxiety"></div>
+<div class="bubble stress"></div>
+
+<div class="auth-box text-center">
+  <h2>Create Account</h2>
+  <p class="text-muted mb-4">This is a private space made to support your journey.</p>
+
+  <form id="registerForm">
+   <input id="name" class="form-control mb-3" placeholder="Name">
+<input id="email" class="form-control mb-3" placeholder="Email">
+<input id="password" type="password" class="form-control mb-3" placeholder="Password">
+<div id="registerError"></div> <!-- Messages apparaissent ici -->
+<button class="btn btn-soft w-100 mb-2" onclick="register()">Register</button>
+
+  </form>
+
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

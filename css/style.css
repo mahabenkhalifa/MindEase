@@ -1,0 +1,208 @@
+.dark-mode {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark-mode .card {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+/* Scroll Down Button */
+.scroll-down {
+  font-size: 1rem;
+  color: #27296d;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s;
+}
+.scroll-down:hover {
+  transform: translateY(5px);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+:root{
+  --violet:#a393eb;
+  --rose:#f5c7f7;
+  --blue:#5e63b6;
+  --primary:#6c63ff;
+  --bg:#f7f8ff;
+}
+
+body{
+  margin:0;
+  font-family:'Nunito',sans-serif;
+  background:var(--bg);
+  overflow-x:hidden;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+  height:90px;
+  padding:0 2rem;
+  background:rgba(39,41,109,0.9);
+}
+
+.navbar-brand{
+  color:white;
+  font-weight:600;
+  font-size:1.6rem;
+}
+
+/* ===== Buttons ===== */
+.btn-soft{
+  background:var(--primary);
+  color:white;
+  border-radius:30px;
+  padding:10px 25px;
+  transition:.3s;
+}
+.btn-soft:hover{
+  opacity:.85;
+  transform:scale(1.05);
+}
+
+/* ===== Dashboard Cards ===== */
+.card{
+  border-radius:20px;
+  margin-top:1rem;
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ===== Bubble background ===== */
+.bubble{
+  position:absolute;
+  border-radius:50%;
+  opacity:0.4;
+  animation:float 12s infinite ease-in-out;
+}
+
+.depression{ background:var(--violet); width:200px; height:200px; top:15%; left:10%; }
+.anxiety{ background:var(--rose); width:300px; height:300px; bottom:10%; right:15%; }
+.stress{ background:var(--blue); width:150px; height:150px; top:30%; right:40%; }
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-40px);}
+  100%{transform:translateY(0);}
+}
+
+/* ===== Auth pages ===== */
+.auth-body{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--bg);
+}
+
+.auth-box{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  width:350px;
+  position:relative;
+  z-index:2;
+}
+
+.icon-bg i{
+  position:absolute;
+  font-size:3rem;
+  color:var(--primary);
+  opacity:0.2;
+  animation:drift 15s infinite linear;
+}
+
+@keyframes drift{
+  from{transform:translateY(0);}
+  to{transform:translateY(-200px);}
+}
+
+/* ===== Dashboard mood buttons ===== */
+.mood{
+  border-radius:20px;
+  padding:25px;
+  color:white;
+  cursor:pointer;
+  transition:.35s;
+  animation:floatMood 4s ease-in-out infinite;
+}
+.mood:hover{
+  transform:translateY(-10px) scale(1.05);
+}
+
+.depression-btn{background:var(--violet);}
+.anxiety-btn{background:var(--rose);}
+.stress-btn{background:var(--blue);}
+
+@keyframes floatMood{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-8px);}
+}
+
+.hero-section h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  letter-spacing: 1px;
+}
+
+.hero-section p.lead {
+  max-width: 700px;
+  font-size: 1.1rem;
+  color: #444;
+}
+.error-msg {
+  color: #ff4d4f;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.text-success {
+  color: #4ade80;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.btn-soft {
+  background: linear-gradient(135deg,#a393eb,#5e63b6);
+  color: #fff;
+  border: none;
+  transition: 0.3s;
+}
+.btn-soft:hover {
+  background: linear-gradient(135deg,#5e63b6,#a393eb);
+  transform: scale(1.05);
+}
+.auth-box {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: 50px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.auth-body {
+  background: #e0e7ff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: float 8s infinite;
+}
+.bubble.depression { width: 120px; height: 120px; background: #a393eb; top: 10%; left: 5%; }
+.bubble.anxiety { width: 100px; height: 100px; background: #f5c7f7; top: 20%; right: 10%; }
+.bubble.stress { width: 140px; height: 140px; background: #5e63b6; bottom: 10%; left: 50%; }
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}

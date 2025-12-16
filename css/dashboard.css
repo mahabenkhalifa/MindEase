@@ -1,0 +1,56 @@
+:root {
+  --primary: #a393eb;
+  --inhale-color: #60a5fa;
+  --hold-color: #fbbf24;
+  --exhale-color: #34d399;
+}
+
+.dashboard-card {
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 20px;
+}
+
+
+#breathCircle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 20px auto;
+  transition: all 4s ease;
+  background: var(--primary);
+}
+
+
+.inhale { background: var(--inhale-color); transform: scale(1.4); }
+.hold { background: var(--hold-color); }
+.exhale { background: var(--exhale-color); transform: scale(1); }
+
+.dark-mode .dashboard-card { background: #1e293b; color: #e5e7eb; }
+.dark-mode .doctor-text { color: #cbd5f5; }
+.dark-mode #breathText { color: #e5e7eb; }
+
+/* Mood bars */
+.mood-bars { display: flex; gap: 15px; align-items: flex-end; height: 150px; }
+.bar { flex: 1; border-radius: 12px; color: white; text-align: center; padding-top: 5px; transition: height 0.5s; }
+.good-btn { background: #34d399; color: white; }
+.neutral-btn { background: #fbbf24; color: white; }
+.bad-btn { background: #f87171; color: white; }
+.mood:hover { transform: scale(1.05); }
+.good { background: #34d399; height: 20px; }
+.neutral { background: #fbbf24; height: 20px; }
+.bad { background: #f87171; height: 20px; }
+
+/* Timeline */
+.timeline { list-style: none; padding-left: 0; }
+.timeline li { padding: 8px 0; border-left: 3px solid var(--primary); padding-left: 15px; margin-bottom: 10px; }
+
+/* Notification */
+.notification {
+  position: fixed; bottom: 20px; right: 20px;
+  background: var(--primary); color: white;
+  padding: 15px 25px; border-radius: 20px;
+  opacity: 0; transition: opacity 0.4s, transform 0.4s;
+  transform: translateY(20px); z-index: 999;
+}
+.notification.show { opacity: 1; transform: translateY(0); }
